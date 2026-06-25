@@ -1,4 +1,4 @@
-module TestPackage
+module MedMNISTClassImbalance
 
 export myTestFunction
 
