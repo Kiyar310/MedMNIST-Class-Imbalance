@@ -1,6 +1,6 @@
-name = "TestPackage"
+name = "MedMNISTClassImbalance"
 uuid = "0bb3cf37-6d81-4c4d-875b-9446c316eec4"
-authors = ["T. Knopp <tobias@knoppweb.de>"]
+authors = ["Kiyarash Rezaeian Kouchesfahani", "Erijon Jashari", "Sanel Muric"]
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
