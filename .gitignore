@@ -1,0 +1,3 @@
+data/
+*.npz
+.DS_Store
