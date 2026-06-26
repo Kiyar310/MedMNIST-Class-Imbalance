@@ -2,6 +2,14 @@ name = "MedMNISTClassImbalance"
 uuid = "0bb3cf37-6d81-4c4d-875b-9446c316eec4"
 authors = ["Kiyarash Rezaeian Kouchesfahani", "Erijon Jashari", "Sanel Muric"]
 
+[deps]
+Flux = "587475ba-b771-5e3f-ad9e-33799f191a9c"
+NPZ = "15e1cf62-19b3-5cfa-8e77-841668bca605"
+
+[compat]
+Flux = "0.16.10"
+NPZ = "0.4.3"
+
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
