@@ -1,5 +1,13 @@
 module MedMNISTClassImbalance
 
+include("ModelPrep.jl")
+
+export prepare_images
+export prepare_labels
+export class_distribution
+export load_breastmnist
+export make_data_loaders
+
 export myTestFunction
 
 """
