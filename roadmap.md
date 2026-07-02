@@ -11,8 +11,8 @@ Outcome:
 
 
 Week 2---- Baseline Model:
-- Implementaion of a CNN in Flux.jl
-- Date processing and training
+- Implementaion of a CNN in Flux.jl  **TO DO**
+- Date processing and training 
 - Compute Accurancy
 - Baseline Classifier
 
