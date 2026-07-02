@@ -1,11 +1,11 @@
 Roadmap
 
 Week 1 -- Project Setup:
-- Set up Git repository 
-- Role assignment
-- Dateset selection
-- Create project structure
-- Create Roadmap 
+- Set up Git repository **DONE**
+- Role assignment **DONE**
+- Dateset selection **DONE**
+- Create project structure **DONE**
+- Create Roadmap W1/W2 DONE
 
 Outcome:
 
