@@ -1,4 +1,5 @@
 using NPZ
+using .MedMNISTClassImbalance
 
 println("=== SMOKE TEST START ===")
 
