@@ -1,4 +1,4 @@
-module
+module MedMNISTClassImbalance
 using NPZ
 using Flux
 using Flux: DataLoader
