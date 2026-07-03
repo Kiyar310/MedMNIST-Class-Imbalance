@@ -1,11 +1,3 @@
-module MedMNISTClassImbalance
-
-export prepare_images,
-       prepare_labels,
-       class_distribution,
-       load_breastmnist,
-       make_data_loaders
-       
 using NPZ
 using Flux
 using Flux: DataLoader
@@ -89,6 +81,4 @@ function make_data_loaders(data; batchsize=64)
     val_loader = DataLoader((data.val.x, data.val.y), batchsize=batchsize, shuffle=false)
     test_loader = DataLoader((data.test.x, data.test.y), batchsize=batchsize, shuffle=false)
     return train_loader, val_loader, test_loader
-end
-
 end
