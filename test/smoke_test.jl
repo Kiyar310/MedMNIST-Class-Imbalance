@@ -1,4 +1,5 @@
 using NPZ
+include("../src/ModelPrep.jl")
 using .MedMNISTClassImbalance
 
 println("=== SMOKE TEST START ===")
