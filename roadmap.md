@@ -11,14 +11,16 @@ Outcome:
 
 
 Week 2---- Baseline Model:
+- Model preperation 
+- Data gathering 
 - Implementaion of a CNN in Flux.jl  
 - Date processing and training 
-- Compute Accurancy
-- Baseline Classifier
 
 
 
 Week 3 ---- Imbalance Handeling:
+- CNN in Flux.jl
+- Compute Accurancy
 - Implementation of weighted loss functions and data
 
 
