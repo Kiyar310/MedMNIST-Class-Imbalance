@@ -1,4 +1,11 @@
 module MedMNISTClassImbalance
+
+export prepare_images,
+       prepare_labels,
+       class_distribution,
+       load_breastmnist,
+       make_data_loaders
+       
 using NPZ
 using Flux
 using Flux: DataLoader
