@@ -7,7 +7,7 @@ export prepare_labels
 export class_distribution
 export load_breastmnist
 export make_data_loaders
-
+export build_cnn
 export myTestFunction
 
 """
