@@ -14,14 +14,16 @@ Week 2---- Baseline Model:
 - Model preperation 
 - Data gathering 
 - Implementaion of a CNN in Flux.jl  
-- Date processing and training 
+- Date processing  
 
 
 
 Week 3 ---- Imbalance Handeling:
 - CNN in Flux.jl
+- Implement training functions
 - Compute Accurancy
-- Implementation of weighted loss functions and data
+- Implementation of ifferent techniques: Weighted loss functions, Oversampling, Undersampling
+- Evaluate Baseline Cnn using Accuracy, Precision, Recall, F1-score and Confusion Matrix
 
 
 
