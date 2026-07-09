@@ -24,4 +24,5 @@ using MedMNISTClassImbalance
     @test metrics.f1 == 0.5
 
     @test evaluate_baseline isa Function
+    @test train_baseline! isa Function
 end
