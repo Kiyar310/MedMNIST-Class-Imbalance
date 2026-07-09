@@ -10,7 +10,13 @@ export class_distribution
 export load_breastmnist
 export make_data_loaders
 export build_cnn
+export class_weights
+export weighted_loss
+export f1_score
+export evaluate
+export train!
 export myTestFunction
+
 
 """
 myTestFunction()
