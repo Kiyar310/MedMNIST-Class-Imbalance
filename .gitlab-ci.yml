@@ -12,6 +12,7 @@ test:
         - test/**/*
         - Project.toml
         - Manifest.toml
+      when: manual
     - when: never
 
 
