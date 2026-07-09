@@ -10,4 +10,5 @@ using MedMNISTClassImbalance
     y = model(x)
 
     @test size(y) == (2, 8)
+    @test train_baseline! isa Function
 end
