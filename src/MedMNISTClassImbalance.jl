@@ -1,6 +1,7 @@
 module MedMNISTClassImbalance
 
 include("ModelPrep.jl")
+include("cnn.jl")
 
 export prepare_images
 export prepare_labels
