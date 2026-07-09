@@ -28,8 +28,8 @@ Week 3 ---- Imbalance Handeling:
 
 
 Week 4 --- Analysis and Finalization:
-Finalization of Oversampling and Undersampling 
-Optimizing of Model
+- Finalization of Oversampling and Undersampling 
+- Optimizing of Model
 
 
 
