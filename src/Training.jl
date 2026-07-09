@@ -101,3 +101,37 @@ function train!(model, train_loader, val_loader, weights; epochs=20, lr=1e-3)
 
     return model
 end
+
+"""
+    train_baseline!(model, train_loader; epochs=5, learning_rate=1e-3)
+
+Train the baseline CNN with standard unweighted logit cross-entropy.
+Returns the average training loss for each epoch.
+"""
+function train_baseline!(model, train_loader; epochs=5, learning_rate=1e-3)
+    optimizer = Adam(learning_rate)
+    optimizer_state = Flux.setup(optimizer, model)
+
+    epoch_losses = Float32[]
+
+    for epoch in 1:epochs
+        batch_losses = Float32[]
+
+        for (x, y) in train_loader
+            loss, grads = Flux.withgradient(model) do m
+                ŷ = m(x)
+                logitcrossentropy(ŷ, y)
+            end
+
+            Flux.update!(optimizer_state, model, grads[1])
+            push!(batch_losses, Float32(loss))
+        end
+
+        avg_loss = sum(batch_losses) / length(batch_losses)
+        push!(epoch_losses, avg_loss)
+
+        println("Epoch $epoch/$epochs - baseline loss: $avg_loss")
+    end
+
+    return epoch_losses
+end

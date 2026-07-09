@@ -15,6 +15,7 @@ export weighted_loss
 export f1_score
 export evaluate
 export train!
+export train_baseline!
 export myTestFunction
 
 
