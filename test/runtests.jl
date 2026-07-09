@@ -10,4 +10,18 @@ using MedMNISTClassImbalance
     y = model(x)
 
     @test size(y) == (2, 8)
+
+    preds = [0, 0, 1, 1]
+    labels = [0, 1, 1, 0]
+
+    cm = confusion_matrix(preds, labels)
+    @test cm == [1 1; 1 1]
+
+    metrics = classification_metrics(preds, labels)
+    @test metrics.accuracy == 0.5
+    @test metrics.precision == 0.5
+    @test metrics.recall == 0.5
+    @test metrics.f1 == 0.5
+
+    @test evaluate_baseline isa Function
 end

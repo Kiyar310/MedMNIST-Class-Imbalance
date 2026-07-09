@@ -3,6 +3,8 @@ module MedMNISTClassImbalance
 include("ModelPrep.jl")
 include("cnn.jl")
 include("Training.jl")
+include("Evaluation.jl")
+
 
 export prepare_images
 export prepare_labels
@@ -15,6 +17,11 @@ export weighted_loss
 export f1_score
 export evaluate
 export train!
+export collect_predictions
+export confusion_matrix
+export classification_metrics
+export evaluate_baseline
+export train_baseline!
 export myTestFunction
 
 
