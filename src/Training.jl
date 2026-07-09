@@ -1,5 +1,6 @@
 using Flux
 using Flux: logitcrossentropy, onecold
+using Statistics: mean
 
 """
     class_weights(raw_labels)
@@ -23,8 +24,10 @@ Weighted logit cross-entropy loss. `weights` is a length-2 vector
 [weight_malignant, weight_benign], applied per class.
 """
 function weighted_loss(model, x, y, weights)
-    ŷ = model(x)
-    return logitcrossentropy(ŷ, y; weight=weights)
+    ŷ = model(x)
+    losses = .-sum(y .* Flux.logsoftmax(ŷ; dims=1); dims=1)
+    sample_weights = sum(weights .* y; dims=1)
+    return mean(sample_weights .* losses)
 end
 
 """
