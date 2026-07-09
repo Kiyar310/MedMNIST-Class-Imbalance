@@ -1,9 +1,9 @@
-include("../src/ModelPrep.jl")
-include("../src/CNN.jl")
-include("../src/Training.jl")
-include("../src/Evaluation.jl")
+module MedMNISTClassImbalance
 
-using .MedMNISTClassImbalance
+include("ModelPrep.jl")
+include("cnn.jl")
+include("Training.jl")
+include("Evaluation.jl")
 
 data = load_breastmnist()
 
