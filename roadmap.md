@@ -6,14 +6,14 @@ Week 1 -- Project Setup:
 - Dateset selection **DONE**
 - Create project structure **DONE**
 - Create Roadmap W1/W2 DONE
+
 **_ ALL DONE_**
 
-
 Week 2---- Baseline Model:
-- Model preperation 
-- Data gathering 
-- Implementaion of a CNN in Flux.jl  
-- Date processing  
+- Model preperation
+- Data gathering
+- Implementaion of a CNN in Flux.jl
+- Date processing
 
 **_DONE_**
 
@@ -26,10 +26,6 @@ Week 3 ---- Imbalance Handeling:
 
 **DONE**
 
-
 Week 4 --- Analysis and Finalization:
-- Finalization of Oversampling and Undersampling 
+- Finalization of Oversampling and Undersampling
 - Optimizing of Model
-
-
-
