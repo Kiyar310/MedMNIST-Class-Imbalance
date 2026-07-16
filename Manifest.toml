@@ -2,7 +2,7 @@
 
 julia_version = "1.12.5"
 manifest_format = "2.0"
-project_hash = "eab59e9c49021f4bae6e4e44170bceb924087096"
+project_hash = "62f5306f7aa0c973e009d392fdc4d0ee1c561334"
 
 [[deps.ADTypes]]
 git-tree-sha1 = "d9aaef7c63466eee4de23b4d9dad03629df54bea"
@@ -493,7 +493,7 @@ uuid = "d6f4376e-aef5-505a-96c1-9c027394607a"
 version = "1.11.0"
 
 [[deps.MedMNISTClassImbalance]]
-deps = ["NPZ"]
+deps = ["Flux", "NPZ", "Statistics"]
 path = "."
 uuid = "0bb3cf37-6d81-4c4d-875b-9446c316eec4"
 version = "0.0.0"

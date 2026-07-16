@@ -4,6 +4,7 @@ include("ModelPrep.jl")
 include("cnn.jl")
 include("Training.jl")
 include("Evaluation.jl")
+include("Sampling.jl")
 
 
 export prepare_images
@@ -23,7 +24,9 @@ export classification_metrics
 export evaluate_baseline
 export train_baseline!
 export myTestFunction
-
+export oversample_training_data
+export undersample_training_data
+export make_sampling_data_loaders
 
 """
 myTestFunction()
