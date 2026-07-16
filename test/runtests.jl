@@ -25,4 +25,8 @@ using MedMNISTClassImbalance
 
     @test evaluate_baseline isa Function
     @test train_baseline! isa Function
+
+    @test oversample_training_data isa Function
+    @test undersample_training_data isa Function
+    @test make_sampling_data_loaders isa Function
 end
