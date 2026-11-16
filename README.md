@@ -24,7 +24,7 @@ Metrics reported: accuracy, precision, recall, F1-score, confusion matrix, false
 **Requirements:** Julia 1.9+ and the BreastMNIST dataset file.
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Kiyar310/MedMNIST-Class-Imbalance.git
 cd med-mnist-class-imbalance-jl
 julia --project=@. -e "import Pkg; Pkg.instantiate()"
 ```
